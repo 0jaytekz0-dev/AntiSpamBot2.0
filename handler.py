@@ -10,6 +10,7 @@ import json
 API_ROOT = 'https://api.groupme.com/v3/'
 FLAGGED_PHRASES = (
     'essay written by professionals',
+    'essays written by professionals',
     'paper writing service',
     'academic writing service',
     'student paper assignments',
