@@ -42,7 +42,6 @@ FLAGGED_PHRASES = (
     'any single girls',
     'any girls single',
     'porn',
-    'Haha',
     'Dm me for fun',
     'Any guys single',
     'Any single guys',
