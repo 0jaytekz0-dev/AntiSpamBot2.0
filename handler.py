@@ -10,6 +10,7 @@ import json
 API_ROOT = 'https://api.groupme.com/v3/'
 FLAGGED_PHRASES = (
     'essay written by professionals',
+    'essays written by professionals',
     'paper writing service',
     'academic writing service',
     'student paper assignments',
@@ -31,6 +32,24 @@ FLAGGED_PHRASES = (
     'super writer',
     'cute writer',
     'hentai',
+    'groupme.com',
+    'https://groupme.com/',
+    '#nsfw',
+    '#nsfwtwt',
+    'nsfwtwt',
+    'dm me for fun',
+    'any single guys',
+    'any guys single',
+    'any single girls',
+    'any girls single',
+    'porn',
+    'Dm me for fun',
+    'Any guys single',
+    'Any single guys',
+    'Any single girls',
+    'Any girls single',
+    'NSFW',
+    'Nsfw',
 )
 
 
