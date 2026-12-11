@@ -34,7 +34,6 @@ FLAGGED_PHRASES = (
     'hentai',
     'join my',
     '#nsfw',
-    'nsfw',
     '#nsfwtwt',
     'nsfwtwt',
     'dm me for fun',
